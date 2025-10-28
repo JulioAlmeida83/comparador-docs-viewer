@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Comparador + PDF Viewer</title>
+    <style>
+      body{background:#f6f7f8;color:#111;margin:0;font-family:system-ui,-apple-system,Segoe UI,Roboto,Ubuntu,"Helvetica Neue",Arial}
+      .card{background:#fff;border-radius:12px;box-shadow:0 4px 14px rgba(0,0,0,0.05);padding:16px}
+      .btn{padding:10px 16px;border-radius:12px;background:#111;color:#fff;border:0;cursor:pointer}
+      .btn[disabled]{opacity:.5;cursor:not-allowed}
+      table{border-collapse:collapse;width:100%}
+      th,td{padding:8px 12px;border-bottom:1px solid #eee;vertical-align:top}
+      .viewer{display:flex;gap:16px}
+      .sidebar{width:360px}
+      .canvas-wrap{position:relative;display:inline-block}
+      .hl{position:absolute;border:2px solid rgba(255,196,0,0.9);background:rgba(255,196,0,0.25);border-radius:4px;pointer-events:none}
+    </style>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
